@@ -1,0 +1,18 @@
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+*.old
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Never commit secrets or licence keys
+.env
+*.key
+*.lic
