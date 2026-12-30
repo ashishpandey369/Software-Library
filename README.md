@@ -23,6 +23,7 @@ A curated personal library of useful software for Windows, electronics, embedded
 |---|---|---|---|
 | Windows 7 | Operating system | [README](Operating-Systems/Windows-7/README.md) | Microsoft / licensed media source |
 | AutoLeveller | CNC | [README](CNC-Software/AutoLeveller/README.md) | Confirm the exact product/vendor before adding a link |
+| LinuxCNC 2.9.9 | CNC | [README](CNC-Software/LinuxCNC/README.md) | [linuxcnc.org/downloads](https://linuxcnc.org/downloads/) |
 
 ## Adding software
 
